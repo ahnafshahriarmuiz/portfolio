@@ -101,10 +101,11 @@ export default function page() {
               aria-label="Introduction"
             >
               <Image
-                src="/me.svg"
+                src="/me.webp"
                 width={200}
                 height={200}
                 alt="Portrait illustration of Ahnaf Shahriar Muiz, full-stack developer"
+                className="rounded-2xl"
                 priority
               />
               <h1 className="w-full mt-8 text-8xl max-xl:text-7xl max-lg:text-6xl font-bold text-orange-950 max-lg:text-center">
