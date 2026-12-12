@@ -66,7 +66,7 @@ export default function page() {
                 <li>
                   <SocialLink
                     Icon={FaGithub}
-                    url="https://github.com/ahanafshahariarmuiz"
+                    url="https://github.com/ahnafshahriarmuiz"
                     label="GitHub profile"
                   />
                 </li>
